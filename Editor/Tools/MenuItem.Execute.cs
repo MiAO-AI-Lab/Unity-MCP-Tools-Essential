@@ -3,8 +3,8 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Reflection;
-using com.MiAO.Unity.MCP.Common;
-using com.MiAO.Unity.MCP.Utils;
+using com.MiAO.MCP.Common;
+using com.MiAO.MCP.Utils;
 using com.IvanMurzak.ReflectorNet.Utils;
 using UnityEngine;
 using UnityEditor;
@@ -13,7 +13,7 @@ using System.Linq;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     public partial class Tool_MenuItem
     {

@@ -9,7 +9,7 @@ using UnityEditor;
 using Newtonsoft.Json;
 using Object = UnityEngine.Object;
 
-namespace com.MiAO.Unity.MCP.Utils
+namespace com.MiAO.MCP.Utils
 {
     /// <summary>
     /// Configuration options for object serialization

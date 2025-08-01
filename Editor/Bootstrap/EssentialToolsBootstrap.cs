@@ -2,12 +2,12 @@ using System;
 using System.Reflection;
 using UnityEngine;
 using UnityEditor;
-using com.MiAO.Unity.MCP;
-using com.MiAO.Unity.MCP.Bootstrap;
-using com.MiAO.Unity.MCP.ToolInjection;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP;
+using com.MiAO.MCP.Bootstrap;
+using com.MiAO.MCP.ToolInjection;
+using com.MiAO.MCP.Common;
 
-namespace com.MiAO.Unity.MCP.Essential.Bootstrap
+namespace com.MiAO.MCP.Essential.Bootstrap
 {
     /// <summary>
     /// Essential Tools Bootstrap - Automatically initializes and registers essential tools
@@ -16,9 +16,9 @@ namespace com.MiAO.Unity.MCP.Essential.Bootstrap
     [InitializeOnLoad]
     public static class EssentialToolsBootstrap
     {
-        private const string PackageName = "com.miao.unity.mcp.essential";
-        private const string HubPackageName = "com.miao.unity.mcp";
-        
+        private const string PackageName = "com.miao.mcp.essential";
+        private const string HubPackageName = "com.miao.mcp";
+
         static EssentialToolsBootstrap()
         {
             // Initialize in next frame to ensure all assemblies are loaded
@@ -54,7 +54,7 @@ namespace com.MiAO.Unity.MCP.Essential.Bootstrap
             try
             {
                 // Try to find the McpPluginUnity class from the Hub package
-                var hubType = Type.GetType("com.MiAO.Unity.MCP.McpPluginUnity, com.MiAO.Unity.MCP.Runtime");
+                var hubType = Type.GetType("com.MiAO.MCP.McpPluginUnity, com.MiAO.MCP.Runtime");
                 return hubType != null;
             }
             catch

@@ -6,14 +6,14 @@ using System.IO;
 using System.Text;
 using com.IvanMurzak.ReflectorNet;
 using com.IvanMurzak.ReflectorNet.Utils;
-using com.MiAO.Unity.MCP.Common;
-using com.MiAO.Unity.MCP.Utils;
+using com.MiAO.MCP.Common;
+using com.MiAO.MCP.Utils;
 using UnityEditor;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
-    using Consts = com.MiAO.Unity.MCP.Common.Consts;
-    
+    using Consts = com.MiAO.MCP.Common.Consts;
+
     public partial class Tool_Assets
     {
         [McpPluginTool

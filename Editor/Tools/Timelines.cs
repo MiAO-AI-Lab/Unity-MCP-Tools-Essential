@@ -1,14 +1,14 @@
 #pragma warning disable CS8632 // The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
 using System;
 using System.Linq;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Common;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Timeline;
 using UnityEngine.Playables;
 using System.Collections.Generic;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     [McpPluginToolType]
     public partial class Tool_Timeline

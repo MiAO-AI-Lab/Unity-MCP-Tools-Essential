@@ -4,14 +4,14 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Reflection;
 using System.Text.Json;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Common;
 using com.IvanMurzak.ReflectorNet.Model.Unity;
-using com.MiAO.Unity.MCP.Utils;
+using com.MiAO.MCP.Utils;
 using com.IvanMurzak.ReflectorNet.Model;
 using com.IvanMurzak.ReflectorNet.Utils;
 using com.IvanMurzak.ReflectorNet;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     [McpPluginToolType]
     public partial class Tool_GameObject

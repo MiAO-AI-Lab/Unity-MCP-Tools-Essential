@@ -1,10 +1,10 @@
 // #pragma warning disable CS8632 // The annotation for nullable reference types should only be used in code within a '#nullable' annotations context.
 // using System.ComponentModel;
-// using com.MiAO.Unity.MCP.Common;
-// using com.MiAO.Unity.MCP.Utils;
+// using com.MiAO.MCP.Common;
+// using com.MiAO.MCP.Utils;
 // using UnityEditor;
 
-// namespace com.MiAO.Unity.MCP.Essential.Tools
+// namespace com.MiAO.MCP.Essential.Tools
 // {
 //     public partial class Tool_Assets
 //     {

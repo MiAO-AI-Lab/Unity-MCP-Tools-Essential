@@ -1,10 +1,10 @@
 using System.Reflection;
 using UnityEngine;
 using UnityEditor;
-using com.MiAO.Unity.MCP.Bootstrap;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Bootstrap;
+using com.MiAO.MCP.Common;
 
-namespace com.MiAO.Unity.MCP.Essential
+namespace com.MiAO.MCP.Essential
 {
     /// <summary>
     /// Essential Tools Bootstrap - Simplified bootstrap using Universal Package Bootstrap Framework
@@ -14,7 +14,7 @@ namespace com.MiAO.Unity.MCP.Essential
     public static class EssentialToolsBootstrap
     {
         // Package configuration
-        private const string PackageName = "com.miao.unity.mcp.essential";
+        private const string PackageName = "com.miao.mcp.essential";
         private const string DisplayName = "Essential Tools";
 
         /// <summary>

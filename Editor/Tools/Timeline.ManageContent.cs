@@ -3,14 +3,14 @@ using System;
 using System.ComponentModel;
 using System.Linq;
 using System.Collections.Generic;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Common;
 using com.IvanMurzak.ReflectorNet.Utils;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Timeline;
 using UnityEngine.Playables;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     public partial class Tool_Timeline
     {

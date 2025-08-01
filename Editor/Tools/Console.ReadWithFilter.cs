@@ -5,11 +5,11 @@ using System.Linq;
 using System.Collections.Generic;
 using System.Reflection;
 using com.IvanMurzak.ReflectorNet.Utils;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Common;
 using UnityEditor;
 using UnityEngine;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     // Ref: https://github.com/Unity-Technologies/UnityCsReference/blob/2022.2/Editor/Mono/LogEntries.bindings.cs 
     [Flags]

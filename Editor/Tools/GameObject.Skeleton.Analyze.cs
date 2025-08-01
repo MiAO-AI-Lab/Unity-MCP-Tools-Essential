@@ -6,13 +6,13 @@ using System.Linq;
 using System.Text;
 using System.Text.RegularExpressions;
 using com.IvanMurzak.ReflectorNet.Utils;
-using com.MiAO.Unity.MCP.Common;
-using com.MiAO.Unity.MCP.Utils;
+using com.MiAO.MCP.Common;
+using com.MiAO.MCP.Utils;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.Animations;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     public partial class Tool_GameObject
     {

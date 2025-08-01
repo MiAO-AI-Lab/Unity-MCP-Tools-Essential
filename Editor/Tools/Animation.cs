@@ -1,8 +1,8 @@
 using UnityEngine;
 using UnityEditor;
-using com.MiAO.Unity.MCP.Common;
+using com.MiAO.MCP.Common;
 
-namespace com.MiAO.Unity.MCP.Essential.Tools
+namespace com.MiAO.MCP.Essential.Tools
 {
     [McpPluginToolType]
     public partial class Tool_Animation

@@ -8,7 +8,7 @@ using com.IvanMurzak.ReflectorNet.Model;
 using com.IvanMurzak.ReflectorNet.Model.Unity;
 using System.Reflection;
 
-namespace com.MiAO.Unity.MCP.Utils
+namespace com.MiAO.MCP.Utils
 {
     /// <summary>
     /// Utility class for type conversion operations, extracted from GameObject.Manage for reuse
